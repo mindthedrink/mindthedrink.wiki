@@ -3,7 +3,7 @@
 
 ## Initial Project
 
-* [Inception Deck](Inception Deck.md)
+* [Inception Deck](Inception-Deck)
 
 
 ## Environment Instructions
